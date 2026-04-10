@@ -4,10 +4,12 @@ const campoPergunta = document.getElementById('pergunta')
 const campoResposta = document.getElementById('resposta')
 const btnNova = document.getElementById('btn-nova')
 const listaCharadasContainer = document.getElementById('lista-charadas')
+const som = new Audio('assets/sound/dragon-studio-bell-ring-390294.mp3')
 
 // Evento que faz o card girar - Apenas na index
 if (cardinner) {
-    cardinner.addEventListener("click", function girar() {
+    cardinner.addEventListener("click", () => {
+            som.play()
         cardinner.classList.toggle('[transform:rotateY(180deg)]')
     })
 }
@@ -112,3 +114,10 @@ if (listaCharadasContainer) {
 }
 
 
+async function adicionarCharadas() {
+
+    
+
+
+    
+}
